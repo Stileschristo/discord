@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/core",
+      "destination": "https://discord.gg/YmMGcgsXEY",
+      "permanent": false
+    }
+  ]
+}
